@@ -114,7 +114,7 @@ int chenPhanTu(int arr[],int n,int flag){
 		printf ("Nhap gia tri can them tai vi tri %d : ",pos);
 		scanf ("%d",&value); 
 		  if(pos<0||pos>100||pos>n){
-		  	printf ("%sVi tri chen khong hop le!#s\n",BRIGHT_RED,RESET); 
+		  	printf ("%sVi tri chen khong hop le!%s\n",BRIGHT_RED,RESET); 
 		  } else {
 		  	for (int i=n;i>pos;i--){
 		  		arr[i]=arr[i-1]; 
@@ -177,4 +177,3 @@ int capNhatPhanTu(int arr[],int n,int flag){
     }
     return n; 
 }
-
